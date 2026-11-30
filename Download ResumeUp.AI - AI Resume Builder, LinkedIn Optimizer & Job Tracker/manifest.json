@@ -1,0 +1,152 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "icons": {
+    "16": "brand-icon.51769988.png",
+    "32": "brand-icon.51769988.png",
+    "48": "brand-icon.51769988.png",
+    "128": "brand-icon.51769988.png"
+  },
+  "manifest_version": 3,
+  "action": {
+    "default_icon": {
+      "16": "brand-icon.51769988.png",
+      "32": "brand-icon.51769988.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "version": "1.7.4",
+  "author": "Resumeup AI <accounts@resumeup.ai>",
+  "name": "ResumeUp.AI - AI Resume Builder, LinkedIn Optimizer & Job Tracker",
+  "description": "Build your resume, optimize LinkedIn, and track job applications effortlessly with AI on ResumeUp.AI. Get hired faster!",
+  "background": {
+    "service_worker": "static/background/index.js"
+  },
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://linkedin.com/*",
+        "https://*.greenhouse.com/*",
+        "https://*.greenhouse.io/*",
+        "https://*.lever.co/*",
+        "https://*.myworkdayjobs.com/*",
+        "https://*.myworkdaysite.com/*",
+        "https://*.icims.com/*",
+        "https://*.ashbyhq.com/*",
+        "https://jobs.jobvite.com/*",
+        "https://*.jobvite.com/*",
+        "https://jobs.smartrecruiters.com/*",
+        "https://*.smartrecruiters.com/*",
+        "https://*.taleo.net/*",
+        "https://*.ultipro.com/*",
+        "https://*.resumeup.ai/*",
+        "http://localhost:3000/*",
+        "<all_urls>"
+      ],
+      "js": [
+        "content.883ade9e.js"
+      ],
+      "all_frames": true,
+      "css": []
+    }
+  ],
+  "host_permissions": [
+    "https://*/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/brand-icon.png",
+        "assets/logo.svg"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://linkedin.com/*",
+        "https://*.greenhouse.com/*",
+        "https://*.greenhouse.io/*",
+        "https://*.lever.co/*",
+        "https://*.myworkdayjobs.com/*",
+        "https://*.myworkdaysite.com/*",
+        "https://*.icims.com/*",
+        "https://*.ashbyhq.com/*",
+        "https://jobs.jobvite.com/*",
+        "https://*.jobvite.com/*",
+        "https://jobs.smartrecruiters.com/*",
+        "https://*.smartrecruiters.com/*",
+        "https://*.taleo.net/*",
+        "https://*.ultipro.com/*",
+        "https://*.resumeup.ai/*",
+        "http://localhost:3000/*",
+        "<all_urls>"
+      ],
+      "resources": [
+        "browser.4ceded9e.js",
+        "content.fc5bffe4.png",
+        "content.dba6c4ec.svg",
+        "content.71da6d62.png",
+        "content.dfad1f08.png",
+        "content.26a10b31.png",
+        "content.9b09e918.png",
+        "content.a2faed64.png",
+        "content.ea958c6a.png",
+        "content.83f0df62.png",
+        "content.4ee47427.png",
+        "content.59a8545a.png",
+        "content.4f09a830.png",
+        "content.5b14975e.svg",
+        "content.5d055ef5.svg",
+        "content.8167f84e.svg",
+        "content.d3fc41f1.png",
+        "content.ea15ca59.png",
+        "content.2d1c1973.png",
+        "content.c26849c2.png",
+        "content.c67d0a5c.png",
+        "content.5f00b8c8.png",
+        "content.e6dcef37.png",
+        "content.d5730020.png",
+        "content.9ff0b3c0.png",
+        "content.33490a08.png",
+        "content.0b5ad81f.png",
+        "content.4c0a862e.png",
+        "content.c2d4c785.png",
+        "content.5d28b1d8.png",
+        "content.33e81aa6.svg",
+        "content.dfd9c66f.png",
+        "content.aac5e346.png",
+        "content.8422e891.png",
+        "content.95bad065.css",
+        "content.bac08185.css",
+        "content.c7b09d9c.css",
+        "content.bb8ab60d.svg",
+        "content.19bf6e26.png",
+        "content.791b5113.png",
+        "content.054809e7.png",
+        "content.561464ba.svg",
+        "content.e454b7af.svg",
+        "content.d02e2b57.svg",
+        "content.231668b2.svg",
+        "content.8c8cd4c2.svg"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; frame-src https://resumeup.ai https://*.resumeup.ai;"
+  },
+  "externally_connectable": {
+    "matches": [
+      "*://resumeup.ai/*",
+      "*://*.resumeup.ai/*",
+      "http://localhost:3000/*"
+    ]
+  }
+}
